@@ -1,0 +1,21 @@
+{
+ "weights": [
+  1.8369,
+  0.8377,
+  0.0,
+  0.0,
+  0.4226,
+  0.5537
+ ],
+ "bias": 0.088,
+ "inputs": [
+  "text_logit",
+  "link_logit",
+  "proof",
+  "strong",
+  "weak",
+  "disguised"
+ ],
+ "verify_at": 0.3004,
+ "scam_at": 0.8739
+}

@@ -1,0 +1,9 @@
+scikit-learn==1.9.1
+numpy>=2.0
+joblib
+streamlit>=1.40
+pillow
+opencv-python-headless
+c2pa-python
+pytesseract
+google-genai

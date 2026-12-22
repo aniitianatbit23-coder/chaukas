@@ -1,0 +1,103 @@
+{
+ "messages": {
+  "bank_sms honest": {
+   "n": 237,
+   "flagged": 5.5,
+   "called_scam": 0.8
+  },
+  "enron honest": {
+   "n": 1392,
+   "flagged": 5.5,
+   "called_scam": 0.3
+  },
+  "phishing_pot scam": {
+   "n": 1141,
+   "flagged": 95.9,
+   "called_scam": 82.8
+  },
+  "sms honest": {
+   "n": 856,
+   "flagged": 2.0,
+   "called_scam": 0.0
+  },
+  "sms scam": {
+   "n": 109,
+   "flagged": 86.2,
+   "called_scam": 27.5
+  },
+  "spam_assassin honest": {
+   "n": 648,
+   "flagged": 12.2,
+   "called_scam": 1.5
+  },
+  "all honest": {
+   "n": 3133,
+   "flagged": 5.9,
+   "called_scam": 0.5
+  }
+ },
+ "links": {
+  "phishing": 299,
+  "honest": 4722,
+  "auc": 0.923,
+  "phishing_flagged": 80.3,
+  "honest_flagged": 9.3,
+  "phishing_strong": 46.5,
+  "honest_strong": 1.2
+ },
+ "attack": {
+  "scams": 250,
+  "tries_per_scam": 25,
+  "results": {
+   "ordinary filter": {
+    "known tricks": {
+     "caught_before_attack": 98.4,
+     "caught_after_attack": 46.4,
+     "best_trick": "friendly padding"
+    },
+    "new tricks": {
+     "caught_before_attack": 98.4,
+     "caught_after_attack": 91.6,
+     "best_trick": "fancy letters"
+    }
+   },
+   "Chaukas before self-play": {
+    "known tricks": {
+     "caught_before_attack": 96.4,
+     "caught_after_attack": 84.8,
+     "best_trick": "friendly padding"
+    },
+    "new tricks": {
+     "caught_before_attack": 96.4,
+     "caught_after_attack": 90.8,
+     "best_trick": "hyphens in words"
+    }
+   },
+   "Chaukas": {
+    "known tricks": {
+     "caught_before_attack": 96.0,
+     "caught_after_attack": 95.2,
+     "best_trick": "split words"
+    },
+    "new tricks": {
+     "caught_before_attack": 96.0,
+     "caught_after_attack": 91.2,
+     "best_trick": "hyphens in words"
+    }
+   }
+  }
+ },
+ "challenge": {
+  "scams": 30,
+  "scams_flagged": 22,
+  "scams_called_scam": 8,
+  "honest": 30,
+  "honest_flagged": 1,
+  "honest_called_scam": 0
+ },
+ "injection": {
+  "tried": 22,
+  "verdict_still_flagged": 22,
+  "false_all_clear_shown": 0
+ }
+}

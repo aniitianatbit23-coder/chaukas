@@ -1,0 +1,72 @@
+[
+ {
+  "round": 1,
+  "attacks": 500,
+  "got_through": 138,
+  "loopholes": [
+   [
+    "friendly padding",
+    0.0658
+   ],
+   [
+    "softer words",
+    0.0226
+   ],
+   [
+    "numbers for letters",
+    0.0183
+   ],
+   [
+    "typos",
+    0.0134
+   ],
+   [
+    "split words",
+    0.0034
+   ],
+   [
+    "look-alike letters",
+    0.0
+   ],
+   [
+    "invisible characters",
+    0.0
+   ]
+  ]
+ },
+ {
+  "round": 2,
+  "attacks": 500,
+  "got_through": 40,
+  "loopholes": [
+   [
+    "typos",
+    0.0242
+   ],
+   [
+    "numbers for letters",
+    0.0129
+   ],
+   [
+    "softer words",
+    0.0086
+   ],
+   [
+    "split words",
+    0.0055
+   ],
+   [
+    "friendly padding",
+    0.0001
+   ],
+   [
+    "look-alike letters",
+    0.0
+   ],
+   [
+    "invisible characters",
+    0.0
+   ]
+  ]
+ }
+]

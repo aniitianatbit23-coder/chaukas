@@ -1,0 +1,4 @@
+-r requirements.txt
+pandas
+pytest
+mcp>=2.3
